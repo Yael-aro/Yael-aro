@@ -61,7 +61,7 @@
 - <img src="https://cdn-icons-png.flaticon.com/512/1157/1157109.png" width="18"/> Learning: **Web Development & AI**
 - <img src="https://cdn-icons-png.flaticon.com/512/126/126472.png" width="18"/> Skills: **JavaScript • Python • React**
 - <img src="https://cdn-icons-png.flaticon.com/512/929/929610.png" width="18"/> Interests: **Open Source & Tech Communities**
-- <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="18"/> Email: **adilhabibi728@gmail.com**
+- <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="18"/> Email: **elarousyyahya@gmail.com**
 
 ---
 
